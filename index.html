@@ -90,6 +90,10 @@ section{padding:72px 0}
 .bonus .card p{font-size:15px;color:#D9C3C0}
 .bonus .de{margin-top:26px;color:var(--champ);font-size:15px}
 
+.depo .prints{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px;align-items:start}
+.depo .prints img{border-radius:14px;box-shadow:0 18px 34px -24px rgba(42,14,24,.6);background:#fff}
+.depo .obs{font-size:13px;color:var(--suave);margin-top:18px}
+
 .faq details{background:#fff;border-radius:12px;padding:18px 22px;margin-bottom:12px;box-shadow:0 10px 24px -20px rgba(42,14,24,.6)}
 .faq summary{font-weight:500;cursor:pointer;list-style:none;color:var(--ameixa)}
 .faq summary::-webkit-details-marker{display:none}
@@ -109,6 +113,7 @@ footer .aviso b{color:#fff}
 
 @media (max-width:820px){
   .bonus .cards{grid-template-columns:1fr}
+  .depo .prints{grid-template-columns:1fr;max-width:440px;margin-left:auto;margin-right:auto}
   .bonus .card img{width:92px;flex-basis:92px}
   section{padding:56px 0}
   .hero{padding:30px 0 52px}
@@ -228,6 +233,19 @@ fbq('track', 'ViewContent', {value: 14.90, currency: 'BRL', content_name: 'De Co
       <div class="gesto"><i>04</i><b>A mensagem no meio do dia</b><p>Uma provocação, uma promessa para mais tarde. A espera também é desejo.</p></div>
       <div class="gesto"><i>07</i><b>A noite de vocês</b><p>Crianças dormindo, porta fechada, uma música. O resto vocês decidem.</p></div>
     </div>
+  </div>
+</section>
+
+<section class="depo center" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">Quem já usou</p>
+    <h2>O que elas contaram <em style="color:var(--carmim)">depois.</em></h2>
+    <div class="prints">
+      <img src="depo1.jpg" alt="Depoimento: O guia e os bônus me ajudaram demais. Meu casamento virou outro, muito mais paixão" width="908" height="200" loading="lazy">
+      <img src="depo2.jpg" alt="Depoimento: Meu marido voltou a me olhar como antes. Fiz direitinho tudo que estava no guia" width="864" height="245" loading="lazy">
+      <img src="depo3.jpg" alt="Depoimento: Estava pensando em me separar e esse guia salvou meu casamento. Só tenho a agradecer" width="925" height="270" loading="lazy">
+    </div>
+    <p class="obs">Mensagens reais de leitoras. Cada casal tem o seu tempo e os resultados variam.</p>
   </div>
 </section>
 
